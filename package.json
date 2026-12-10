@@ -2,7 +2,7 @@
     "name": "smart-folding",
     "displayName": "Smart Folding",
     "description": "WebStorm-like code folding UX for VS Code: a bigger, highlighted, clickable '···' badge on folded blocks and single-line folds that hide the closing bracket.",
-    "version": "1.1.0",
+    "version": "1.1.1",
     "publisher": "SeyMi",
     "license": "MIT",
     "engines": {
